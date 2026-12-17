@@ -1,0 +1,41 @@
+# Node
+node_modules/
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local databases
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Logs and temporary files
+*.log
+.DS_Store
+
+# Uploaded screenshots
+backend/market_screenshots/
+*.tsbuildinfo
+
+# Backup files
+*.backup
+
+# Temporary development scripts
+apply_backend_update.py
+apply_signal_history_update.py
+
+# Backup files
+*.bak
+*.backup
+*.before-*
